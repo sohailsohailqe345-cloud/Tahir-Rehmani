@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Sharu AI Studio</string>
+    <string name="brand_subtitle">Autonomous AI Agent Workspace • شارو اے آئی اسٹوڈیو</string>
+    <string name="firebase_notice">Sample Mode: Cloud Gemini AI features require Firebase AI Logic. Local tools, workspace files, voice, and task engine are active.</string>
+    <string name="tool_not_configured">Tool not configured yet.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Agent</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_workspace">Files</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="urdu_nav_home">ہوم</string>
+    <string name="urdu_nav_chat">ایجنٹ</string>
+    <string name="urdu_nav_tasks">ٹاسکس</string>
+    <string name="urdu_nav_workspace">فائلز</string>
+    <string name="urdu_nav_tools">ٹولز</string>
+    <string name="urdu_nav_settings">سیٹنگز</string>
+    <string name="start_task">Start Task</string>
+    <string name="pause_task">Pause</string>
+    <string name="resume_task">Resume</string>
+    <string name="stop_task">Stop</string>
+    <string name="task_input_hint">Ask Sharu Agent in English, Urdu, or Roman Urdu...</string>
+    <string name="task_input_hint_urdu">انگلش، اردو یا رومن اردو میں ٹاسک لکھیں...</string>
+</resources>

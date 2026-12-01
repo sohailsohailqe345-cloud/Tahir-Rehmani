@@ -1,0 +1,6 @@
+{
+  "name": "Sharu AI Studio",
+  "description": "Advanced bilingual (English & Urdu) AI Agent workspace with multi-step task planning, execution engine, voice interaction, and tool orchestration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
